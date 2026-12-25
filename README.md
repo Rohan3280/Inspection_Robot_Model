@@ -5,7 +5,7 @@ Industrial Safety Monitoring using NVIDIA Jetson Nano
 
 <p align="center" style="font-size:1.2em; color: #888;">
 Real-Time Edge AI Solution | Face Recognition, Helmet Detection, and Activity Classification  
-Developed by Rahul Narendra Sharma | CIRD Summer Training 2025
+Developed by Rahul Narendra Sharma | ML and Software Development Intern, Jaiprakash Power Ventures Ltd.
 </p>
 
 ---
@@ -15,8 +15,8 @@ Developed by Rahul Narendra Sharma | CIRD Summer Training 2025
 **Integration of Multiple Deep Learning Models on NVIDIA Jetson Nano**  
 **Real-Time Industrial Safety Monitoring System**  
 **Rahul Narendra Sharma**  
-**CIRD Summer Industrial Training 2025**  
-**6 July 2025**
+**Jaiprakash Power Ventures Ltd. (JPVL)**  
+**March - August 2025**
 
 ---
 
@@ -157,6 +157,6 @@ Developed by Rahul Narendra Sharma | CIRD Summer Training 2025
 ![Demo Output](/working_images/app_feed.jpg)
 > A high-performance, edge-computing solution designed for low-latency environments and real-time actionable insights.  
 > Author: Rahul Narendra Sharma  
-> Developed under CIRD Summer Training Program, 2025
+> Developed during an internship at Jaiprakash Power Ventures Ltd., 2025
 
 ---
